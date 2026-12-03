@@ -21,6 +21,6 @@ if __name__ == "__main__":
     )
     fl.server.start_server(
         server_address="0.0.0.0:8088",
-        config=fl.server.ServerConfig(num_rounds=3),
+        config=fl.server.ServerConfig(num_rounds=10),
         strategy=strategy,
     )
